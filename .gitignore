@@ -9,6 +9,8 @@ dist/
 web-build/
 expo-env.d.ts
 
+/android
+
 # Native
 .kotlin/
 *.orig.*
@@ -37,3 +39,55 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+
+
+# OS files
+Thumbs.db
+ehthumbs.db
+*.swp
+*.log
+
+# VSCode
+.vscode/
+
+# Android/Gradle cache
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/app/src/main/assets/
+
+# Android/Android Studio
+android/app/src/main/java/com/sunnatilla/StickerSmash/generated/
+android/app/src/main/java/com/sunnatilla/StickerSmash/generated/
+.idea/
+*.iml  
+
+# iOS (agar iOS build qilmoqchi bo‘lsang)
+ios/
+*.xcworkspace
+*.xcuserstate
+Pods/
+Podfile.lock
+
+# Expo Dev Tools cache
+.expo-shared/
+
+# Build output
+*.apk
+*.aab
+*.ipa
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Environment
+.env
+.env*.local
+.envrc
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
